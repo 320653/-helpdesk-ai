@@ -656,4 +656,3 @@ st.caption(
     "User requests are processed in memory and are not saved "
     "or sent to external services by this application."
 )
-
